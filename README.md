@@ -1,6 +1,6 @@
 # Mathematical Modeling and Analysis of Multiscale Dynamics in Hepatitis C Virus Infection
 
-Numerical companion to the manuscript by **Djioifack Francis Etienne**, **Ndongmo Teeya Hyacinthe** and **Kuate Mabap Thierry**.
+Numerical companion to the manuscript by **Dr. Djiofack Francis Etienne**, **Dr. Ndongmo Teytsa Hyacinthe** and **M. Kuate Mabap Thierry**.
 
 How do macrophages and the time since a cell became infected shape the course of hepatitis C virus (HCV) infection within a host? The model links viral RNA inside liver cells to the populations of hepatocytes and macrophages and to the concentration of free virus. The notebook generates the trajectories, figures and tables from the model equations and the parameter values it specifies.
 
